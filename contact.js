@@ -21,7 +21,7 @@ formulaire.addEventListener("submit", async function (event) {
             body: donnees
         });
 
-                const resultat = await reponse.json();
+        const resultat = await reponse.json();
         console.log("Réponse Web3Forms :", resultat);
 
         if (resultat.success) {
@@ -34,10 +34,6 @@ formulaire.addEventListener("submit", async function (event) {
     } catch (erreur) {
         console.error("Erreur :", erreur);
         statut.textContent = "Erreur : " + erreur.message;
-        statut.className = "erreur";
-    }
-    } catch (erreur) {
-        statut.textContent = "Une erreur est survenue. Veuillez réessayer ou me contacter directement par e-mail.";
         statut.className = "erreur";
     }
 
