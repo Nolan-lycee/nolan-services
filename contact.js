@@ -1,0 +1,40 @@
+const formulaire = document.querySelector("#formulaire-contact");
+const statut = document.querySelector("#statut-formulaire");
+const bouton = formulaire.querySelector("button[type='submit']");
+
+formulaire.addEventListener("submit", async function (event) {
+    event.preventDefault();
+
+    bouton.disabled = true;
+    bouton.textContent = "Envoi en cours...";
+    statut.textContent = "";
+    statut.className = "";
+
+    const donnees = new FormData(formulaire);
+    donnees.append("access_key", "COLLE_TA_CLE_ICI");
+    donnees.append("subject", "Demande de contact - Nolan Services");
+    donnees.append("from_name", "Site Nolan Services");
+
+    try {
+        const reponse = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: donnees
+        });
+
+        const resultat = await reponse.json();
+
+        if (resultat.success) {
+            statut.textContent = "Merci ! Votre message a bien été envoyé. Je vous réponds rapidement.";
+            statut.className = "succes";
+            formulaire.reset();
+        } else {
+            throw new Error("Échec de l'envoi");
+        }
+    } catch (erreur) {
+        statut.textContent = "Une erreur est survenue. Veuillez réessayer ou me contacter directement par e-mail.";
+        statut.className = "erreur";
+    }
+
+    bouton.disabled = false;
+    bouton.textContent = "Envoyer ma demande";
+});

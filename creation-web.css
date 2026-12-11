@@ -1,0 +1,623 @@
+
+/* =====================================================
+   NOLAN SERVICES — CRÉATION WEB
+===================================================== */
+
+:root {
+    --web-fond: #080e20;
+    --web-fond-secondaire: #101a32;
+    --web-bleu: #246bfd;
+    --web-cyan: #45d9ff;
+    --web-blanc: #f5f7ff;
+    --web-texte: #b7c1d8;
+    --web-bordure: rgba(137, 166, 230, 0.16);
+}
+
+/* =====================================================
+   BASE
+===================================================== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =====================================================
+   BANNIÈRE
+===================================================== */
+
+.banniere-web {
+    min-height: 570px;
+    padding: 90px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background: var(--web-fond);
+    color: var(--web-blanc);
+    box-sizing: border-box;
+}
+
+.contenu-banniere-web {
+    max-width: 610px;
+}
+
+.surtitre-web {
+    display: block;
+    color: var(--web-cyan);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.contenu-banniere-web h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.contenu-banniere-web h1 span,
+.introduction-web h2 span,
+.titre-section-web h2 span,
+.contact-web h2 span {
+    color: var(--web-bleu);
+}
+
+.contenu-banniere-web p {
+    color: var(--web-texte);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.bouton-web {
+    display: inline-block;
+    padding: 14px 27px;
+    background: var(--web-bleu);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.bouton-web:hover {
+    background: #1857d9;
+    transform: translateY(-3px);
+}
+
+/* IMAGE DE LA BANNIÈRE */
+
+.image-banniere-web {
+    width: 45%;
+    min-height: 340px;
+    border: 1px solid var(--web-bordure);
+    border-radius: 12px;
+    background:
+        linear-gradient(145deg, rgba(36, 107, 253, 0.12), transparent 60%),
+        var(--web-fond-secondaire);
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.image-banniere-web::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid var(--web-bordure);
+    border-radius: 8px;
+}
+
+.image-banniere-web::after {
+    content: "</>";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 100px;
+    font-weight: 700;
+    color: rgba(69, 217, 255, 0.65);
+    letter-spacing: -8px;
+}
+
+/* =====================================================
+   INTRODUCTION
+===================================================== */
+
+.introduction-web {
+    padding: 100px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.texte-introduction-web {
+    flex: 1;
+    max-width: 620px;
+}
+
+.introduction-web h2,
+.titre-section-web h2 {
+    color: #172b3a;
+    font-size: 34px;
+    line-height: 1.35;
+    margin-bottom: 25px;
+}
+
+.texte-introduction-web p {
+    color: #65717e;
+    line-height: 1.9;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+/* ILLUSTRATION DE L'INTRODUCTION */
+
+.image-introduction-web {
+    flex: 1;
+    max-width: 470px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5fc;
+    border-radius: 14px;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.carte-ecran-web {
+    width: 100%;
+    max-width: 340px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(20, 40, 70, 0.12);
+}
+
+.barre-ecran {
+    height: 35px;
+    background: #e8edf5;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 12px;
+}
+
+.barre-ecran span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #aab8ca;
+}
+
+.contenu-ecran {
+    padding: 30px 22px;
+}
+
+.ligne-ecran {
+    height: 9px;
+    width: 75%;
+    background: #dce5f2;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.ligne-ecran.grande {
+    width: 90%;
+    height: 16px;
+    background: var(--web-bleu);
+}
+
+.ligne-ecran.courte {
+    width: 50%;
+}
+
+.blocs-ecran {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.blocs-ecran div {
+    flex: 1;
+    height: 65px;
+    background: #edf3ff;
+    border-radius: 6px;
+}
+
+.blocs-ecran div:nth-child(2) {
+    background: #dcecff;
+}
+
+/* =====================================================
+   TITRES DE SECTIONS
+===================================================== */
+
+.titre-section-web {
+    grid-column: 1 / -1;
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 35px;
+}
+
+.titre-section-web > p {
+    color: #65717e;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   PRESTATIONS
+===================================================== */
+
+.prestations-web {
+    padding: 100px 5%;
+    background: #f4f6fa;
+    box-sizing: border-box;
+}
+
+.grille-prestations-web {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.carte-web {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    min-height: 220px;
+    padding: 35px;
+    background: white;
+    border: 1px solid #e6eaf0;
+    border-radius: 14px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carte-web:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(20, 40, 70, 0.08);
+}
+
+.visuel-carte-web {
+    width: 130px;
+    min-width: 130px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf3ff;
+    border-radius: 12px;
+}
+
+.visuel-carte-web span {
+    font-size: 50px;
+}
+
+.contenu-carte-web {
+    flex: 1;
+    min-width: 0;
+}
+
+.carte-web h3 {
+    color: #172b3a;
+    font-size: 21px;
+    margin: 0 0 15px;
+}
+
+.carte-web p {
+    color: #65717e;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* TABLETTES */
+
+@media (max-width: 900px) {
+    .grille-prestations-web {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SMARTPHONES */
+
+@media (max-width: 600px) {
+    .prestations-web {
+        padding: 65px 6%;
+    }
+
+    .carte-web {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .visuel-carte-web {
+        width: 100%;
+        height: 110px;
+    }
+}
+
+
+/* =====================================================
+   APPROCHE — NOTRE MÉTHODE
+===================================================== */
+
+.approche-web {
+    padding: 100px 9%;
+    background: var(--web-fond-secondaire);
+    color: var(--web-blanc);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.approche-web .titre-section-web h2 {
+    color: var(--web-blanc);
+}
+
+.approche-web .titre-section-web > p {
+    color: var(--web-texte);
+}
+
+.etapes-web {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.etape-web {
+    padding: 30px 22px;
+    border: 1px solid var(--web-bordure);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.025);
+    text-align: left;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.etape-web:hover {
+    transform: translateY(-5px);
+    border-color: var(--web-cyan);
+}
+
+.etape-web > span {
+    display: inline-block;
+    color: var(--web-cyan);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.etape-web h3 {
+    color: var(--web-blanc);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.etape-web p {
+    color: var(--web-texte);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+.contact-web {
+    padding: 100px 9%;
+    text-align: center;
+    background: white;
+    box-sizing: border-box;
+}
+
+.contenu-contact-web {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-web h2 {
+    color: #172b3a;
+    font-size: 34px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.contenu-contact-web p {
+    color: #65717e;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+.apparition {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.apparition.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================================================
+   PIED DE PAGE
+===================================================== */
+
+.footer {
+    padding: 30px 8%;
+    background: #183728;
+    color: white;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.liens-footer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.liens-footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.liens-footer a:hover {
+    color: var(--web-cyan);
+}
+
+/* =====================================================
+   RETOUR EN HAUT
+===================================================== */
+
+.retour-haut {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(8, 14, 32, 0.85);
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    border-radius: 50%;
+    z-index: 100;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.retour-haut:hover {
+    background: var(--web-bleu);
+    transform: translateY(-4px);
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .introduction-web {
+        gap: 40px;
+    }
+
+    .etapes-web {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+
+    .banniere-web {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 75px 7%;
+        gap: 40px;
+    }
+
+    .image-banniere-web {
+        width: 100%;
+        min-height: 260px;
+    }
+
+    .introduction-web {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 75px 9%;
+    }
+
+    .image-introduction-web {
+        max-width: none;
+    }
+
+    .prestations-web,
+    .approche-web {
+        padding: 75px 7%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .banniere-web {
+        padding: 65px 6%;
+    }
+
+    .contenu-banniere-web h1 {
+        font-size: 36px;
+    }
+
+        .introduction-web h2,
+    .titre-section-web h2,
+    .approche-web h2,
+    .contact-web h2 {
+        font-size: 27px;
+    }
+
+    .approche-web {
+        padding: 75px 8%;
+    }
+
+    .etapes-web {
+        grid-template-columns: 1fr;
+    }
+
+    .carte-web {
+        padding: 27px;
+    }
+
+    .contact-web {
+        padding: 75px 7%;
+    }
+
+    .liens-footer {
+        gap: 15px;
+    }
+}
+
+/* =====================================================
+   RESPECT DES PRÉFÉRENCES D'ANIMATION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .apparition {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .carte-web,
+    .etape-web,
+    .bouton-web {
+        transition: none;
+    }
+}

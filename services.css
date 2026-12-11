@@ -1,0 +1,271 @@
+
+/* BANDEAU DE PRÉSENTATION */
+
+.banniere-services {
+    background-color: #172b3a;
+    padding: 65px 8%;
+    color: white;
+}
+
+.contenu-banniere-services {
+    max-width: 900px;
+}
+
+.surtitre-services {
+    color: #b8c8d5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.contenu-banniere-services h1 {
+    color: white;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.contenu-banniere-services > p:last-child {
+    color: #e0e7ed;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+
+
+
+/* PRÉSENTATION DES PRESTATIONS */
+
+.prestation-service {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 75px 8%;
+    background-color: #f3eee5;
+    border-bottom: 1px solid #ded8ce;
+}
+
+
+/* ALTERNANCE DES COULEURS */
+
+.prestation-service.inverse {
+    background-color: #f0f5f1;
+    flex-direction: row-reverse;
+    border-bottom: 1px solid #dce5dd;
+}
+
+
+/* IMAGES */
+
+.image-service {
+    width: 50%;
+    flex-shrink: 0;
+}
+
+.image-service img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.4s ease;
+}
+
+.image-service img:hover {
+    transform: scale(1.03);
+}
+
+
+/* TEXTES */
+
+.texte-service {
+    width: 50%;
+}
+
+.texte-service h2 {
+    color: #172b3a;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 15px 0 20px;
+}
+
+.texte-service p:not(.surtitre-services) {
+    color: #52615b;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* PETITS TITRES */
+
+.texte-service .surtitre-services {
+    color: #244d3b;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+/* LISTE DES PRESTATIONS */
+
+.texte-service ul {
+    padding-left: 0;
+    list-style: none;
+    margin-top: 20px;
+}
+
+.texte-service li {
+    color: #3f4b45;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 10px;
+}
+
+
+/* ADAPTATION AUX TÉLÉPHONES ET TABLETTES */
+
+@media screen and (max-width: 768px) {
+
+    .prestation-service,
+    .prestation-service.inverse {
+        flex-direction: column;
+        gap: 25px;
+        padding: 45px 20px;
+    }
+
+    .image-service,
+    .texte-service {
+        width: 100%;
+    }
+
+    .image-service img {
+        height: 240px;
+    }
+
+    .texte-service h2 {
+        font-size: 28px;
+    }
+
+    .texte-service p:not(.surtitre-services) {
+        font-size: 15px;
+    }
+
+    .texte-service li {
+        font-size: 14px;
+    }
+
+}
+/* ZONE D'INTERVENTION */
+
+.zone-intervention {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 75px 8%;
+    background-color: white;
+}
+
+.texte-zone {
+    width: 40%;
+}
+
+.texte-zone h2 {
+    color: #172b3a;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.texte-zone p:not(.surtitre-services) {
+    color: #52615b;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.image-zone {
+    width: 60%;
+}
+
+.image-zone img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+/* VERSION MOBILE */
+
+@media screen and (max-width: 768px) {
+    .zone-intervention {
+        flex-direction: column;
+        gap: 25px;
+        padding: 45px 20px;
+    }
+
+    .texte-zone,
+    .image-zone {
+        width: 100%;
+    }
+
+    .texte-zone h2 {
+        font-size: 25px;
+    }
+}
+
+/* BOUTON RETOUR EN HAUT */
+
+.retour-haut {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+
+    font-size: 25px;
+    text-decoration: none;
+    border-radius: 50%;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.retour-haut.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.retour-haut:hover {
+    background-color: rgba(0, 0, 0, 0.85);
+    transform: translateY(-5px);
+}
+/* REMONTÉE FLUIDE */
+
+html {
+    scroll-behavior: smooth;
+}
+/* =====================================================
+   ANIMATIONS D'APPARITION
+===================================================== */
+
+.apparition {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.apparition.visible {
+    opacity: 1;
+    transform: translateY(0);
+}

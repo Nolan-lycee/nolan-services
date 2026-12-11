@@ -1,0 +1,333 @@
+
+/* =====================================================
+   NOLAN SERVICES — PAGE TARIFS
+===================================================== */
+
+/* FOND GÉNÉRAL */
+
+body {
+    background-color: #f5f6f8;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =====================================================
+   BANDEAU PRINCIPAL
+===================================================== */
+
+.banniere-tarifs {
+    padding: 85px 8%;
+    background: #172b3a;
+    color: white;
+}
+
+.contenu-banniere-tarifs {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.surtitre-tarifs {
+    color: #45a0ff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.banniere-tarifs h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin: 0 0 20px;
+}
+
+.banniere-tarifs p:not(.surtitre-tarifs) {
+    max-width: 650px;
+    color: #d0d9e2;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =====================================================
+   CONTENU PRINCIPAL
+===================================================== */
+
+.contenu-tarifs {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 70px 6% 100px;
+    box-sizing: border-box;
+}
+
+/* INTRODUCTION */
+
+.introduction-tarifs {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.introduction-tarifs h2 {
+    color: #172b3a;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.introduction-tarifs p {
+    color: #697582;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* =====================================================
+   CATÉGORIES
+===================================================== */
+
+.categorie-tarif {
+    background: white;
+    border: 1px solid #e4e8ee;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.categorie-tarif:hover {
+    box-shadow: 0 8px 25px rgba(23, 43, 58, 0.06);
+}
+
+/* EN-TÊTE CLIQUABLE */
+
+.entete-categorie {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 45px 30px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+}
+
+.numero-categorie {
+    color: #246bfd;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nom-categorie {
+    flex: 1;
+    color: #172b3a;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.icone-categorie {
+    color: #246bfd;
+    font-size: 25px;
+    font-weight: 400;
+    transition: transform 0.3s ease;
+}
+
+/* ROTATION DU + QUAND LA CATÉGORIE EST OUVERTE */
+
+.categorie-tarif.active .icone-categorie {
+    transform: rotate(45deg);
+}
+
+/* =====================================================
+   CONTENU DÉROULANT
+===================================================== */
+
+.contenu-categorie {
+    display: none;
+    padding: 0 30px 25px;
+}
+
+.categorie-tarif.active .contenu-categorie {
+    display: block;
+}
+
+/* =====================================================
+   TABLEAU DES TARIFS
+===================================================== */
+
+.tableau-tarifs {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Largeur de la colonne des tarifs */
+.tableau-tarifs th:last-child {
+    width: 25%;
+    text-align: right;
+}
+
+.tableau-tarifs th {
+    padding: 14px 15px;
+    background: #f5f7fa;
+    color: #172b3a;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.tableau-tarifs td {
+    padding: 17px 15px;
+    border-bottom: 1px solid #edf0f3;
+    color: #65717e;
+    font-size: 13px;
+}
+
+.tableau-tarifs tr:last-child td {
+    border-bottom: none;
+}
+
+.tableau-tarifs td.tarif-unique {
+    color: #246bfd;
+    font-weight: 600;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* =====================================================
+   BLOC CONTACT
+===================================================== */
+
+.contact-tarifs {
+    margin-top: -20px;
+    padding: 45px 35px;
+    background: white;
+    border: 1px solid #e4e8ee;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-tarifs h2 {
+    color: #172b3a;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.contact-tarifs p {
+    color: #697582;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.contact-tarifs a {
+    display: inline-block;
+    padding: 13px 27px;
+    background: #246bfd;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-tarifs a:hover {
+    background: #1455dc;
+    transform: translateY(-3px);
+}
+
+/* =====================================================
+   RESPONSIVE — TABLETTES ET MOBILES
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .banniere-tarifs {
+        padding: 65px 7%;
+    }
+
+    .banniere-tarifs h1 {
+        font-size: 32px;
+    }
+
+    .contenu-tarifs {
+    padding: 75px 6% 20px;
+    }
+
+    .introduction-tarifs h2 {
+        font-size: 25px;
+    }
+
+    .entete-categorie {
+        gap: 12px;
+        padding: 22px 18px;
+    }
+
+    .nom-categorie {
+        font-size: 14px;
+    }
+
+    .contenu-categorie {
+        padding: 0 15px 20px;
+        overflow-x: auto;
+    }
+
+    .tableau-tarifs {
+        min-width: 420px;
+    }
+
+    .contact-tarifs {
+        padding: 35px 20px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .banniere-tarifs h1 {
+        font-size: 27px;
+    }
+
+    .numero-categorie {
+        font-size: 12px;
+    }
+
+    .nom-categorie {
+        font-size: 13px;
+    }
+}
+
+.tableau-tarifs td[rowspan] {
+    vertical-align: middle;
+    text-align: right;
+}
+
+.tableau-tarifs td strong {
+    display: block;
+    color: #172b3a;
+    margin-bottom: 5px;
+}
+
+.tableau-tarifs td p {
+    color: #65717e;
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.7;
+}
+/* =====================================================
+   TRANSITION ONDULÉE
+===================================================== */
+
+.transition-tarifs {
+    position: relative;
+    z-index: -1;
+    width: 100%;
+    height: 100px;
+    margin-top: -65px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.transition-tarifs svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}

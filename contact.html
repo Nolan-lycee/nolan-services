@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nolan Services | Contact</title>
+
+    <meta name="description" content="Contactez Nolan Services pour toute demande de renseignement ou de devis.">
+
+    <!-- POLICE POPPINS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <!-- BARRE DE NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="Logo-nolan-service.png" alt="Logo Nolan Services">
+        </a>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="services.html">Nos services</a>
+            <a href="creation-web.html">Création web</a>
+            <a href="tarifs.html">Tarifs</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="contact.html" class="bouton-nav">Demander un devis</a>
+
+    </header>
+    <!-- BANDEAU CONTACT -->
+    <header class="banniere-contact">
+
+        <div class="contenu-banniere-contact">
+
+            <p class="surtitre-contact">CONTACT</p>
+
+            <h1>Parlons de votre projet.</h1>
+
+            <p>
+                Une question, un besoin ou une demande de devis ?
+                N'hésitez pas à me contacter.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENU PRINCIPAL -->
+    <main class="contenu-contact">
+
+<section class="formulaire-contact">
+
+    <div class="introduction-formulaire">
+        <h2>Envoyez-nous votre demande</h2>
+        <p>Remplissez les informations ci-dessous pour préparer votre message.</p>
+    </div>
+
+    <form id="formulaire-contact">
+
+        <div class="champs-contact">
+
+            <div class="champ-contact">
+                <label for="nom">Nom et prénom</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom et prénom" required>
+            </div>
+
+            <div class="champ-contact">
+             <label for="email">Adresse e-mail</label>
+             <input
+             type="email"
+              id="email"
+              name="email"
+              placeholder="exemple@gmail.com"
+              required
+            pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+              title="Veuillez saisir une adresse e-mail valide, par exemple nom@gmail.com"
+              >
+            </div>
+
+            <div class="champ-contact">
+                <label for="telephone">Téléphone (facultatif)</label>
+                <input type="tel" id="telephone" name="telephone" placeholder="Votre numéro de téléphone">
+            </div>
+
+            <div class="champ-contact">
+                <label for="prestation">Prestation souhaitée</label>
+                <select id="prestation" name="prestation" required>
+                    <option value="">Choisissez une prestation</option>
+                    <option value="Jardinage et entretien extérieur">Jardinage</option>
+                    <option value="Petits travaux">Petits travaux</option>
+                    <option value="Dépannage informatique">Dépannage informatique</option>
+                    <option value="Création de sites web">Création de sites web</option>
+                    <option value="Autre demande">Autre demande</option>
+                </select>
+            </div>
+
+            <div class="champ-contact champ-message">
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Décrivez votre besoin..." required></textarea>
+            </div>
+
+        </div>
+
+        
+<div class="choix-messagerie">
+    <button type="submit" class="bouton-envoi-contact">
+        Envoyer ma demande
+    </button>
+    <p id="statut-formulaire" role="status"></p>
+</div>
+
+
+    </form>
+
+</section>
+
+
+    </main>
+
+
+   <!-- PIED DE PAGE -->
+
+    <footer class="footer">
+
+        <div class="footer-identite">
+            <h2>NOLAN SERVICES</h2>
+            <p>Services de proximité & création web</p>
+        </div>
+
+        <hr>
+
+        <nav class="footer-navigation">
+            <a href="index.html">Accueil</a>
+            <a href="services.html">Nos services</a>
+            <a href="creation-web.html">Création web</a>
+            <a href="tarifs.html">Tarifs</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <hr>
+
+        <div class="footer-mentions">
+            <p>© 2026 Nolan Services. Tous droits réservés.</p>
+            <p>Site conçu et réalisé par Nolan Services.</p>
+        </div>
+
+    </footer>
+        <!-- RETOUR EN HAUT -->
+    
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+
+</body>
+</html>

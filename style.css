@@ -1,0 +1,628 @@
+
+/* ========================================
+   RÉGLAGES GÉNÉRAUX
+======================================== */
+
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   BARRE DE NAVIGATION
+======================================== */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 90px;
+    padding: 0 5%;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+/* LOGO */
+
+.logo img {
+    width: 220px;
+    height: auto;
+    margin-left: 40px;
+}
+
+/* LIENS */
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navbar nav a {
+    position: relative;
+    text-decoration: none;
+    color: #172b3a;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* SOULIGNEMENT ANIMÉ */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 90px;
+    padding: 0 5%;
+    background-color: white;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.navbar nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 100%;
+    height: 2px;
+    background-color: #244d3b;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.navbar nav a:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* ========================================
+   BOUTON DE NAVIGATION
+======================================== */
+
+.bouton-nav {
+    background-color: #244d3b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   GRANDE BANNIÈRE D'ACCUEIL
+======================================== */
+
+.banniere-accueil {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 500px;
+    padding: 0 0 0 5%;
+    background-color: #172b3a;
+    box-sizing: border-box;
+}
+
+/* TEXTE À GAUCHE */
+
+.presentation {
+    width: 45%;
+    color: white;
+    margin-left: 40px;
+}
+
+.surtitre {
+    color: #b8c8d5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.presentation h1 {
+    color: white;
+    text-align: left;
+    font-size: 48px;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.description {
+    color: #e0e7ed;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 520px;
+}
+
+
+/* ========================================
+   BOUTON DE LA BANNIÈRE
+======================================== */
+
+.bouton-accueil {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 25px;
+    background-color: #244d3b;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.bouton-accueil:hover {
+    background-color: #367052;
+}
+
+
+/* ========================================
+   PHOTO À DROITE
+======================================== */
+
+.image-accueil {
+    position: relative;
+    width: 60%;
+    height: 100%;
+    flex-shrink: 0;
+}
+
+.image-accueil img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+
+/* FUSION PROGRESSIVE AVEC LE FOND */
+
+.image-accueil::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        #172b3a 0%,
+        rgba(23, 43, 58, 0.9) 20%,
+        rgba(23, 43, 58, 0.5) 55%,
+        transparent 100%
+    );
+    z-index: 1;
+}
+
+
+/* ========================================
+   SECTION DES QUATRE SERVICES
+======================================== */
+
+.services-accueil {
+    display: flex;
+    align-items: flex-start;
+    background-color: white;
+    padding: 35px 5%;
+}
+
+/* CHAQUE SERVICE */
+
+.service {
+    flex: 1;
+    text-align: center;
+    padding: 0 25px;
+    border-right: 1px solid #dddddd;
+}
+
+.service:last-child {
+    border-right: none;
+}
+
+/* TITRES DES SERVICES */
+
+.service h3 {
+    position: relative;
+    display: inline-block;
+    color: #172b3a;
+    font-size: 17px;
+    margin: 0 0 18px;
+}
+
+/* SOULIGNEMENT ANIMÉ DES TITRES */
+
+.service h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: #244d3b;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.service h3:hover::after {
+    transform: scaleX(1);
+}
+
+/* PHOTOS DES SERVICES */
+
+.service img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.4s ease;
+}
+
+.service img:hover {
+    transform: scale(1.06);
+}
+
+
+/* ========================================
+   SECTION PRÉSENTATION DE L'ENTREPRISE
+======================================== */
+
+.presentation-entreprise {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 8%;
+    background-color: white;
+}
+
+/* PHOTO À GAUCHE */
+
+.image-presentation {
+    width: 50%;
+}
+
+.image-presentation img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: transform 0.4s ease;
+}
+
+.image-presentation img:hover {
+    transform: scale(1.03);
+}
+
+/* TEXTE À DROITE */
+
+.texte-presentation {
+    width: 50%;
+}
+
+.texte-presentation h2 {
+    color: #172b3a;
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.texte-presentation p:not(.surtitre) {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   ANIMATION DES BOUTONS
+======================================== */
+
+.bouton-nav,
+.bouton-accueil {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.bouton-nav:hover,
+.bouton-accueil:hover {
+    transform: translateY(-4px);
+}
+
+
+/* ========================================
+   PIED DE PAGE
+======================================== */
+
+.footer {
+    background-color: #244d3b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* IDENTITÉ */
+
+.footer-identite h2 {
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+.footer-identite p {
+    color: #e0e8e2;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* SÉPARATEURS */
+
+.footer hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    max-width: 650px;
+    margin: 22px auto;
+}
+
+/* NAVIGATION */
+
+.footer-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-navigation a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* SOULIGNEMENT PROGRESSIF */
+
+.footer-navigation a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 1px;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.footer-navigation a:hover::after {
+    transform: scaleX(1);
+}
+
+/* MENTIONS */
+
+.footer-mentions p {
+    color: #e0e8e2;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+
+/* ========================================
+   ADAPTATION AUX TÉLÉPHONES ET TABLETTES
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* BARRE DE NAVIGATION */
+
+    .navbar {
+        height: auto;
+        padding: 15px 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo img {
+        display: block;
+        width: 160px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 14px;
+    }
+
+    .bouton-nav {
+        margin-bottom: 5px;
+    }
+
+
+    /* BANNIÈRE D'ACCUEIL */
+
+    .banniere-accueil {
+        height: auto;
+        flex-direction: column;
+        padding: 35px 20px 0;
+    }
+
+    .presentation {
+        width: 100%;
+        margin: 0;
+    }
+
+    .presentation h1 {
+        font-size: 36px;
+        line-height: 1.15;
+        margin: 20px 0;
+    }
+
+    .description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .image-accueil {
+        width: calc(100% + 40px);
+        height: 260px;
+        margin: 25px -20px 0;
+    }
+
+    .image-accueil::before {
+        width: 100%;
+        height: 35%;
+        top: 0;
+        background: linear-gradient(
+            to bottom,
+            #172b3a,
+            transparent
+        );
+    }
+
+
+    /* CARTES DES SERVICES */
+
+    .services-accueil {
+        flex-wrap: wrap;
+        padding: 25px 15px;
+    }
+
+    .service {
+        flex: 0 0 50%;
+        box-sizing: border-box;
+        padding: 15px 10px;
+    }
+
+    .service:nth-child(2) {
+        border-right: none;
+    }
+
+    .service h3 {
+        font-size: 15px;
+    }
+
+    .service img {
+        height: 110px;
+    }
+
+
+    /* SECTION PRÉSENTATION */
+
+    .presentation-entreprise {
+        flex-direction: column;
+        gap: 30px;
+        padding: 45px 20px;
+    }
+
+    .image-presentation,
+    .texte-presentation {
+        width: 100%;
+    }
+
+    .image-presentation img {
+        height: 240px;
+    }
+
+    .texte-presentation h2 {
+        font-size: 28px;
+    }
+
+
+    /* PIED DE PAGE */
+
+    .footer-navigation {
+        gap: 18px;
+    }
+
+    .footer-navigation a {
+        font-size: 13px;
+    }
+
+}
+
+
+/* ========================================
+   BOUTON RETOUR EN HAUT
+======================================== */
+
+.retour-haut {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+
+    font-size: 25px;
+    text-decoration: none;
+    border-radius: 50%;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.retour-haut.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.retour-haut:hover {
+    background-color: rgba(0, 0, 0, 0.85);
+    transform: translateY(-5px);
+}
+
+
+/* ========================================
+   REMONTÉE FLUIDE
+======================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* =====================================================
+   ANIMATIONS D'APPARITION — ACCUEIL
+===================================================== */
+
+.apparition {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.apparition.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* RESPECT DES PRÉFÉRENCES D'ANIMATION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .apparition {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+}
