@@ -21,15 +21,21 @@ formulaire.addEventListener("submit", async function (event) {
             body: donnees
         });
 
-        const resultat = await reponse.json();
+                const resultat = await reponse.json();
+        console.log("Réponse Web3Forms :", resultat);
 
         if (resultat.success) {
             statut.textContent = "Merci ! Votre message a bien été envoyé. Je vous réponds rapidement.";
             statut.className = "succes";
             formulaire.reset();
         } else {
-            throw new Error("Échec de l'envoi");
+            throw new Error(resultat.message || "Échec de l'envoi");
         }
+    } catch (erreur) {
+        console.error("Erreur :", erreur);
+        statut.textContent = "Erreur : " + erreur.message;
+        statut.className = "erreur";
+    }
     } catch (erreur) {
         statut.textContent = "Une erreur est survenue. Veuillez réessayer ou me contacter directement par e-mail.";
         statut.className = "erreur";
