@@ -11,7 +11,7 @@ formulaire.addEventListener("submit", async function (event) {
     statut.className = "";
 
     const donnees = new FormData(formulaire);
-    donnees.append("access_key", "COLLE_TA_CLE_ICI");
+    donnees.append("access_key", "5fb51b96-59c7-41ed-84c0-41c535046fe5");
     donnees.append("subject", "Demande de contact - Nolan Services");
     donnees.append("from_name", "Site Nolan Services");
 
